@@ -1,19 +1,19 @@
 {
-    "version": "0.8.26",
+    "version": "0.8.27",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/attainable-engineer/attain-cli/releases/download/v0.8.26/attain_0.8.26_windows_amd64.zip",
+            "url": "https://github.com/attainable-engineer/attain-cli/releases/download/v0.8.27/attain_0.8.27_windows_amd64.zip",
             "bin": [
                 "attain.exe"
             ],
-            "hash": "e529dfd2c1760a84cd81a381298c7c9650e418e12cfc226b4974b79aa35b9e70"
+            "hash": "40c30253928691aa2cacaf88124f7c78a1e84ceebb7df04e645c675f986a2a0a"
         },
         "arm64": {
-            "url": "https://github.com/attainable-engineer/attain-cli/releases/download/v0.8.26/attain_0.8.26_windows_arm64.zip",
+            "url": "https://github.com/attainable-engineer/attain-cli/releases/download/v0.8.27/attain_0.8.27_windows_arm64.zip",
             "bin": [
                 "attain.exe"
             ],
-            "hash": "03028f07caf9ec780a8e0aaefe7b4c31a387e9ac002f51820cd5405569daa110"
+            "hash": "ecf34eb9e720944d11c36cd3e9fce1e68cce32c43bd04a5d1d8a9706290426f8"
         }
     },
     "homepage": "https://attainable.software",
